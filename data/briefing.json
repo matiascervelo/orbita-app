@@ -1,70 +1,61 @@
 {
-  "editionDate": "2026-11-27",
+  "editionDate": "2026-11-28",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-11-27T19:27:03.913665+00:00",
+  "generatedAt": "2026-11-28T18:13:31.766401+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "7f8e03088c5dd247",
-      "title": "Teto de juros do financiamento imobiliário “vai ser resolvido”, acredita presidente do Bradesco",
-      "url": "https://secovi.com.br/teto-de-juros-do-financiamento-imobiliario-vai-ser-resolvido-acredita-presidente-do-bradesco/",
-      "publishedAt": "2026-11-25T15:37:22+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
-    },
-    {
-      "id": "c2c742814aba01ab",
-      "title": "Gana é eleita na ONU Turismo e Brasil assume vice-presidência",
-      "url": "https://agenciabrasil.ebc.com.br/esportes/noticia/2026-11/gana-e-eleita-na-onu-turismo-e-brasil-assume-vice-presidencia",
-      "publishedAt": "2026-11-26T00:36:00+00:00",
+      "id": "419dad8c5068e38a",
+      "title": "Governo avalia que novo tarifaço dos EUA busca proteger big techs",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/governo-avalia-que-novo-tarifaco-dos-eua-busca-proteger-big-techs",
+      "publishedAt": "2026-11-27T19:20:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
-      "category": "Interesses"
+      "category": "Mundo"
     },
     {
-      "id": "d84b3e58f9b2812c",
-      "title": "CMN reduz juros do Fundo Clima para baterias nacionais",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/cmn-reduz-juros-do-fundo-clima-para-baterias-nacionais",
-      "publishedAt": "2026-11-27T10:02:00+00:00",
+      "id": "01b7508bfffaeaa3",
+      "title": "Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
+      "publishedAt": "2026-11-27T22:47:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
-      "id": "3b95c6a43475b98a",
-      "title": "Preços da indústria sobem 0,98% em outubro, puxados por alimentos e combustíveis",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48755-precos-da-industria-sobem-0-98-em-outubro-puxados-por-alimentos-e-combustiveis.html",
-      "publishedAt": "2026-11-26T12:00:00+00:00",
+      "id": "5b8818e0e6c2d7fe",
+      "title": "Ferramenta gratuita reúne mudanças para MEIs e pequenos negócios",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/ferramenta-gratuita-reune-mudancas-para-meis-e-pequenos-negocios",
+      "publishedAt": "2026-11-27T17:26:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
+    },
+    {
+      "id": "af4d4bc89e2c9cc0",
+      "title": "Caicó (RN): IBGE destaca alcance global e oportunidades da CONFEST/CONFEGE 2026 no Seridó potiguar",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48794-em-caico-rn-no-serido-potiguar-ibge-destaca-participacao-global-e-oportunidades-da-confest-confege-2026.html",
+      "publishedAt": "2026-11-27T15:49:29+00:00",
       "source": "IBGE",
       "feed": "IBGE — Agência de Notícias",
       "category": "Brasil"
     },
     {
-      "id": "00fb2209452058df",
-      "title": "Em novembro IPCA-15 é de 0,22%",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48751-noticiaipca15novembro.html",
-      "publishedAt": "2026-11-26T12:00:00+00:00",
-      "source": "IBGE",
-      "feed": "IBGE — Agência de Notícias",
-      "category": "Brasil"
+      "id": "68f9d946113ad999",
+      "title": "Equador: Noboa tenta se consolidar em eleição com oposição reduzida",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/equador-noboa-tenta-se-consolidar-em-eleicao-com-oposicao-reduzida",
+      "publishedAt": "2026-11-27T11:00:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Internacional",
+      "category": "Mundo"
     },
     {
-      "id": "bd483a5d5fd0f1b7",
-      "title": "Fundo de pensão, fundo imobiliário e franquia: o self storage tem mais de um caminho para crescer",
-      "url": "https://secovi.com.br/fundo-de-pensao-fundo-imobiliario-e-franquia-o-self-storage-tem-mais-de-um-caminho-para-crescer/",
-      "publishedAt": "2026-11-26T21:05:21+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
-    },
-    {
-      "id": "d399460f2bab6e57",
-      "title": "China: questões comerciais com EUA devem ser resolvidas com diálogo",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/china-questoes-comerciais-com-eua-devem-ser-resolvidas-com-dialogo",
-      "publishedAt": "2026-11-26T11:54:00+00:00",
+      "id": "9fa3b4e1fd675c83",
+      "title": "Brasil quer aproximar Mercosul de mercados do Caribe e América Central",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-quer-aproximar-mercosul-de-mercados-do-caribe-e-america-central",
+      "publishedAt": "2026-11-27T20:57:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
@@ -74,7 +65,7 @@
     {
       "category": "Mundo",
       "target": 3,
-      "count": 1
+      "count": 3
     },
     {
       "category": "Brasil",
@@ -89,12 +80,12 @@
     {
       "category": "Mercado imobiliário",
       "target": 4,
-      "count": 2
+      "count": 0
     },
     {
       "category": "Interesses",
       "target": 2,
-      "count": 1
+      "count": 0
     }
   ],
   "warnings": [],
