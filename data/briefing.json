@@ -1,7 +1,7 @@
 {
-  "editionDate": "2026-11-28",
+  "editionDate": "2026-11-29",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-11-28T18:13:31.766401+00:00",
+  "generatedAt": "2026-11-29T18:40:29.708664+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
@@ -50,22 +50,13 @@
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
-    },
-    {
-      "id": "9fa3b4e1fd675c83",
-      "title": "Brasil quer aproximar Mercosul de mercados do Caribe e América Central",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/brasil-quer-aproximar-mercosul-de-mercados-do-caribe-e-america-central",
-      "publishedAt": "2026-11-27T20:57:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Internacional",
-      "category": "Mundo"
     }
   ],
   "coverage": [
     {
       "category": "Mundo",
       "target": 3,
-      "count": 3
+      "count": 2
     },
     {
       "category": "Brasil",
