@@ -1,62 +1,62 @@
 {
-  "editionDate": "2026-11-29",
+  "editionDate": "2026-11-30",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-11-29T18:40:29.708664+00:00",
+  "generatedAt": "2026-11-30T23:21:50.618866+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "419dad8c5068e38a",
-      "title": "Governo avalia que novo tarifaço dos EUA busca proteger big techs",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/governo-avalia-que-novo-tarifaco-dos-eua-busca-proteger-big-techs",
-      "publishedAt": "2026-11-27T19:20:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Internacional",
-      "category": "Mundo"
-    },
-    {
-      "id": "01b7508bfffaeaa3",
-      "title": "Dólar cai quase 4% e fecha em R$ 5,51, após anúncio de Trabuco",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/dolar-cai-quase-4-e-fecha-em-r-551-apos-anuncio-de-trabuco",
-      "publishedAt": "2026-11-27T22:47:00+00:00",
+      "id": "4c5e6d1e4afb4d98",
+      "title": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
+      "publishedAt": "2026-11-30T10:18:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
-      "id": "5b8818e0e6c2d7fe",
-      "title": "Ferramenta gratuita reúne mudanças para MEIs e pequenos negócios",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/ferramenta-gratuita-reune-mudancas-para-meis-e-pequenos-negocios",
-      "publishedAt": "2026-11-27T17:26:00+00:00",
+      "id": "7c4c0af5c421b5cf",
+      "title": "Entenda as mudanças no rotativo do cartão de crédito",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito",
+      "publishedAt": "2026-11-29T12:26:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
-      "id": "af4d4bc89e2c9cc0",
-      "title": "Caicó (RN): IBGE destaca alcance global e oportunidades da CONFEST/CONFEGE 2026 no Seridó potiguar",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48794-em-caico-rn-no-serido-potiguar-ibge-destaca-participacao-global-e-oportunidades-da-confest-confege-2026.html",
-      "publishedAt": "2026-11-27T15:49:29+00:00",
-      "source": "IBGE",
-      "feed": "IBGE — Agência de Notícias",
-      "category": "Brasil"
-    },
-    {
-      "id": "68f9d946113ad999",
-      "title": "Equador: Noboa tenta se consolidar em eleição com oposição reduzida",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/equador-noboa-tenta-se-consolidar-em-eleicao-com-oposicao-reduzida",
-      "publishedAt": "2026-11-27T11:00:00+00:00",
+      "id": "f9646610df2a0ef4",
+      "title": "Direita espanhola vence eleições e pode governar com extrema-direita",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
+      "publishedAt": "2026-11-29T22:58:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
+    },
+    {
+      "id": "6024babf5a14352a",
+      "title": "Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/morre-oswaldo-lopes-ex-presidente-da-tv-encontro-das-aguas",
+      "publishedAt": "2026-11-29T16:44:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Geral",
+      "category": "Brasil"
+    },
+    {
+      "id": "bd829282a7d4dff1",
+      "title": "Série original Meu Pedaço do Brasil faz turismo cívico em Brasília",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/serie-original-meu-pedaco-do-brasil-faz-turismo-civico-em-brasilia",
+      "publishedAt": "2026-11-29T12:52:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Cultura",
+      "category": "Interesses"
     }
   ],
   "coverage": [
     {
       "category": "Mundo",
       "target": 3,
-      "count": 2
+      "count": 1
     },
     {
       "category": "Brasil",
@@ -76,7 +76,7 @@
     {
       "category": "Interesses",
       "target": 2,
-      "count": 0
+      "count": 1
     }
   ],
   "warnings": [],
