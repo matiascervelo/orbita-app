@@ -1,55 +1,73 @@
 {
-  "editionDate": "2026-11-30",
+  "editionDate": "2026-12-02",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-11-30T23:21:50.618866+00:00",
+  "generatedAt": "2026-12-02T07:55:02.445058+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "4c5e6d1e4afb4d98",
-      "title": "Receita paga nesta segunda lote da malha fina do Imposto de Renda",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/receita-paga-nesta-segunda-lote-da-malha-fina-do-imposto-de-renda",
-      "publishedAt": "2026-11-30T10:18:00+00:00",
+      "id": "68d7c97789cfef4a",
+      "title": "Reforma Tributária e planejamento de vendas são temas de encontro do Sebrae-SP em Buri",
+      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/reforma-tributaria-e-planejamento-de-vendas-sao-temas-de-encontro-do-sebrae-sp-em-buri/",
+      "publishedAt": "2026-12-01T19:22:52+00:00",
+      "source": "Sebrae-SP",
+      "feed": "Sebrae-SP — Notícias",
+      "category": "Brasil"
+    },
+    {
+      "id": "5fa2a98e18378247",
+      "title": "Sebrae-SP e Prefeitura de Piratininga promovem encontro para empreendedores com foco nas tendências para 2027",
+      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/sebrae-sp-e-prefeitura-de-piratininga-promovem-encontro-para-empreendedores-com-foco-nas-tendencias-para-2027/",
+      "publishedAt": "2026-12-01T19:27:42+00:00",
+      "source": "Sebrae-SP",
+      "feed": "Sebrae-SP — Notícias",
+      "category": "Brasil"
+    },
+    {
+      "id": "e6037e86c13c72cd",
+      "title": "São Paulo conquista 1o lugar no Prêmio de Eficiência Tributária",
+      "url": "https://www.agenciasp.sp.gov.br/governo/sao-paulo-conquista-1o-lugar-no-premio-de-eficiencia-tributaria/",
+      "publishedAt": "2026-12-01T20:12:36+00:00",
+      "source": "Agência SP",
+      "feed": "Agência SP — Notícias",
+      "category": "São Paulo"
+    },
+    {
+      "id": "5e1c01de02867ac0",
+      "title": "Missão Inova Olhar leva empresários de Barretos, Bebedouro e Viradouro para conhecer negócios de referência em São Paulo",
+      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/missao-inova-olhar-leva-empresarios-de-barretos-bebedouro-e-viradouro-para-conhecer-negocios-de-referencia-em-sao-paulo/",
+      "publishedAt": "2026-12-01T19:17:58+00:00",
+      "source": "Sebrae-SP",
+      "feed": "Sebrae-SP — Notícias",
+      "category": "São Paulo"
+    },
+    {
+      "id": "ea8cb5f6e58a5551",
+      "title": "Estudo da Firjan estima que El Niño pode reduzir PIB em 1,1%",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/estudo-da-firjan-estima-que-el-nino-pode-reduzir-pib-em-11",
+      "publishedAt": "2026-12-01T22:47:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
-      "id": "7c4c0af5c421b5cf",
-      "title": "Entenda as mudanças no rotativo do cartão de crédito",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-mudancas-no-rotativo-do-cartao-de-credito",
-      "publishedAt": "2026-11-29T12:26:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
+      "id": "4c6e443c52c51f95",
+      "title": "Tarcísio de Freitas anuncia nova secretária dos Direitos da Pessoa com Deficiência e confirma permanência de titular do Turismo",
+      "url": "https://www.agenciasp.sp.gov.br/governo/tarcisio-de-freitas-anuncia-nova-secretaria-dos-direitos-da-pessoa-com-deficiencia-e-confirma-permanencia-de-titular-do-turismo/",
+      "publishedAt": "2026-12-01T16:54:23+00:00",
+      "source": "Agência SP",
+      "feed": "Agência SP — Notícias",
+      "category": "Interesses"
     },
     {
-      "id": "f9646610df2a0ef4",
-      "title": "Direita espanhola vence eleições e pode governar com extrema-direita",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-11/direita-espanhola-vence-eleicoes-e-pode-governar-com-extrema-direita",
-      "publishedAt": "2026-11-29T22:58:00+00:00",
+      "id": "510da82195048d41",
+      "title": "ONU: Brasil sobe duas posições no ranking do IDH",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-sobe-duas-posicoes-no-ranking-do-idh",
+      "publishedAt": "2026-12-01T14:04:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
-    },
-    {
-      "id": "6024babf5a14352a",
-      "title": "Morre Oswaldo Lopes, ex-presidente da TV Encontro das Águas",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/morre-oswaldo-lopes-ex-presidente-da-tv-encontro-das-aguas",
-      "publishedAt": "2026-11-29T16:44:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Geral",
-      "category": "Brasil"
-    },
-    {
-      "id": "bd829282a7d4dff1",
-      "title": "Série original Meu Pedaço do Brasil faz turismo cívico em Brasília",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/serie-original-meu-pedaco-do-brasil-faz-turismo-civico-em-brasilia",
-      "publishedAt": "2026-11-29T12:52:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Cultura",
-      "category": "Interesses"
     }
   ],
   "coverage": [
@@ -66,7 +84,7 @@
     {
       "category": "São Paulo",
       "target": 2,
-      "count": 0
+      "count": 2
     },
     {
       "category": "Mercado imobiliário",
