@@ -1,16 +1,25 @@
 {
-  "editionDate": "2026-12-03",
+  "editionDate": "2026-12-04",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-03T12:32:40.161113+00:00",
+  "generatedAt": "2026-12-04T19:00:06.632290+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "7b61f61f0f8a5b95",
-      "title": "Erros de boa-fé na reforma tributária não terão multa, diz Receita",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/erros-de-boa-fe-na-reforma-tributaria-nao-terao-multa-diz-receita",
-      "publishedAt": "2026-12-02T19:41:00+00:00",
+      "id": "f6937740dd419e2a",
+      "title": "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
+      "publishedAt": "2026-12-03T22:46:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
+    },
+    {
+      "id": "fa06698a88d6be61",
+      "title": "Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro",
+      "publishedAt": "2026-12-03T14:45:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
@@ -25,65 +34,29 @@
       "category": "Mercado imobiliário"
     },
     {
-      "id": "6aafc7df7492d060",
-      "title": "Câmara aprova política de convivência sociocultural, arte e economia solidária no SUS",
-      "url": "https://www.camara.leg.br/noticias/1325372-camara-aprova-politica-de-convivencia-sociocultural-arte-e-economia-solidaria-no-sus",
-      "publishedAt": "2026-12-03T00:38:00+00:00",
-      "source": "Agência Câmara",
-      "feed": "Agência Câmara — Geral",
+      "id": "86a555d6c6ac436b",
+      "title": "IBGE lança classificação do Grau de Urbanização (DEGURBA) para comparação internacional urbana e rural",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48839-degurba.html",
+      "publishedAt": "2026-12-03T13:00:00+00:00",
+      "source": "IBGE",
+      "feed": "IBGE — Agência de Notícias",
       "category": "Brasil"
     },
     {
-      "id": "b4e6b49a6fb043f0",
-      "title": "Congresso instala comissão para analisar regras do Imposto Seletivo para 2027",
-      "url": "https://www.camara.leg.br/noticias/1325213-congresso-instala-comissao-para-analisar-regras-do-imposto-seletivo-para-2027",
-      "publishedAt": "2026-12-02T23:07:00+00:00",
-      "source": "Agência Câmara",
-      "feed": "Agência Câmara — Geral",
-      "category": "Brasil"
-    },
-    {
-      "id": "3fd3fc8fc9d98c2d",
-      "title": "DATA SECOVISP: o universo de dados do setor imobiliário",
-      "url": "https://secovi.com.br/data-secovisp-o-universo-de-dados-do-setor-imobiliario/",
-      "publishedAt": "2026-12-02T08:00:42+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
-    },
-    {
-      "id": "20d7be560220f812",
-      "title": "NPS de condomínio com síndico bem avaliado chega a 72, contra média de 13, aponta pesquisa do SíndicoNet",
-      "url": "https://secovi.com.br/nps-de-condominio-com-sindico-bem-avaliado-chega-a-72-contra-media-de-13-aponta-pesquisa-do-sindiconet/",
-      "publishedAt": "2026-12-02T21:23:34+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
-    },
-    {
-      "id": "70fbeaf4d9c287cd",
-      "title": "“A pessoa não compra tijolo, ela compra sonho”, diz diretor da Lello ao defender que o condomínio seja pensado desde o projeto",
-      "url": "https://secovi.com.br/a-pessoa-nao-compra-tijolo-ela-compra-sonho-diz-diretor-da-lello-ao-defender-que-o-condominio-seja-pensado-desde-o-projeto/",
-      "publishedAt": "2026-12-02T20:50:46+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
-    },
-    {
-      "id": "8c797fa81c34cd08",
-      "title": "Manual orienta setor de turismo a receber melhor tutores com pets",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/manual-orienta-setor-de-turismo-a-receber-melhor-tutores-com-pets",
-      "publishedAt": "2026-12-02T14:34:00+00:00",
+      "id": "795305f0fce23c47",
+      "title": "Lula embarca para Montevidéu nesta tarde para 69a Cúpula do Mercosul",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
+      "publishedAt": "2026-12-03T18:26:00+00:00",
       "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Interesses"
+      "feed": "Agência Brasil — Internacional",
+      "category": "Mundo"
     }
   ],
   "coverage": [
     {
       "category": "Mundo",
       "target": 3,
-      "count": 0
+      "count": 1
     },
     {
       "category": "Brasil",
@@ -98,12 +71,12 @@
     {
       "category": "Mercado imobiliário",
       "target": 4,
-      "count": 4
+      "count": 1
     },
     {
       "category": "Interesses",
       "target": 2,
-      "count": 1
+      "count": 0
     }
   ],
   "warnings": [],
