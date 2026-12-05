@@ -1,38 +1,11 @@
 {
-  "editionDate": "2026-12-04",
+  "editionDate": "2026-12-05",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-04T19:00:06.632290+00:00",
+  "generatedAt": "2026-12-05T18:45:06.145754+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
-    {
-      "id": "f6937740dd419e2a",
-      "title": "Governo anuncia auxílio ao setor aéreo com crédito de R$ 3 bilhões",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-anuncia-auxilio-ao-setor-aereo-com-credito-de-r-3-bilhoes",
-      "publishedAt": "2026-12-03T22:46:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
-    },
-    {
-      "id": "fa06698a88d6be61",
-      "title": "Bolsa Família: governo antecipa e unifica parcelas para 10 de dezembro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-familia-governo-antecipa-e-unifica-parcelas-para-10-de-dezembro",
-      "publishedAt": "2026-12-03T14:45:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
-    },
-    {
-      "id": "6c6eca71dcbe79d5",
-      "title": "Incorporadoras e administradoras devem atuar juntas desde a concepção do empreendimento, defendem vice-presidentes do Secovi-SP",
-      "url": "https://secovi.com.br/incorporadoras-e-administradoras-devem-atuar-juntas-desde-a-concepcao-do-empreendimento-defendem-vice-presidentes-do-secovi-sp/",
-      "publishedAt": "2026-12-02T20:49:12+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
-    },
     {
       "id": "86a555d6c6ac436b",
       "title": "IBGE lança classificação do Grau de Urbanização (DEGURBA) para comparação internacional urbana e rural",
@@ -43,10 +16,28 @@
       "category": "Brasil"
     },
     {
-      "id": "795305f0fce23c47",
-      "title": "Lula embarca para Montevidéu nesta tarde para 69a Cúpula do Mercosul",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-embarca-para-montevideu-nesta-tarde-para-69a-cupula-do-mercosul",
-      "publishedAt": "2026-12-03T18:26:00+00:00",
+      "id": "1a24c3e212774e53",
+      "title": "Sebrae-SP ensina empreendedores e produtores rurais de Manduri a venderem para prefeitura",
+      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/sebrae-sp-ensina-empreendedores-e-produtores-rurais-de-manduri-a-venderem-para-prefeitura/",
+      "publishedAt": "2026-12-04T17:29:08+00:00",
+      "source": "Sebrae-SP",
+      "feed": "Sebrae-SP — Notícias",
+      "category": "Brasil"
+    },
+    {
+      "id": "83338259c4f7bd50",
+      "title": "IBGE lança classificação do Grau de Urbanização",
+      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ibge-lanca-classificacao-do-grau-de-urbanizacao",
+      "publishedAt": "2026-12-03T17:27:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Geral",
+      "category": "Brasil"
+    },
+    {
+      "id": "e3bcfcb8c06384e7",
+      "title": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
+      "publishedAt": "2026-12-04T18:16:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
@@ -71,7 +62,7 @@
     {
       "category": "Mercado imobiliário",
       "target": 4,
-      "count": 1
+      "count": 0
     },
     {
       "category": "Interesses",
