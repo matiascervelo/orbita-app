@@ -1,20 +1,11 @@
 {
-  "editionDate": "2026-12-05",
+  "editionDate": "2026-12-06",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-05T18:45:06.145754+00:00",
+  "generatedAt": "2026-12-06T18:42:54.908867+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
-    {
-      "id": "86a555d6c6ac436b",
-      "title": "IBGE lança classificação do Grau de Urbanização (DEGURBA) para comparação internacional urbana e rural",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48839-degurba.html",
-      "publishedAt": "2026-12-03T13:00:00+00:00",
-      "source": "IBGE",
-      "feed": "IBGE — Agência de Notícias",
-      "category": "Brasil"
-    },
     {
       "id": "1a24c3e212774e53",
       "title": "Sebrae-SP ensina empreendedores e produtores rurais de Manduri a venderem para prefeitura",
@@ -25,12 +16,21 @@
       "category": "Brasil"
     },
     {
-      "id": "83338259c4f7bd50",
-      "title": "IBGE lança classificação do Grau de Urbanização",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/ibge-lanca-classificacao-do-grau-de-urbanizacao",
-      "publishedAt": "2026-12-03T17:27:00+00:00",
+      "id": "9c36a9b8b86265be",
+      "title": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
+      "publishedAt": "2026-12-05T12:32:00+00:00",
       "source": "Agência Brasil",
-      "feed": "Agência Brasil — Geral",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
+    },
+    {
+      "id": "4e2a4f20c602cb96",
+      "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
+      "publishedAt": "2026-12-04T22:43:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
