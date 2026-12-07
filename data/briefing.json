@@ -1,43 +1,34 @@
 {
-  "editionDate": "2026-12-06",
+  "editionDate": "2026-12-07",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-06T18:42:54.908867+00:00",
+  "generatedAt": "2026-12-07T23:46:59.241751+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "1a24c3e212774e53",
-      "title": "Sebrae-SP ensina empreendedores e produtores rurais de Manduri a venderem para prefeitura",
-      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/sebrae-sp-ensina-empreendedores-e-produtores-rurais-de-manduri-a-venderem-para-prefeitura/",
-      "publishedAt": "2026-12-04T17:29:08+00:00",
-      "source": "Sebrae-SP",
-      "feed": "Sebrae-SP — Notícias",
-      "category": "Brasil"
-    },
-    {
-      "id": "9c36a9b8b86265be",
-      "title": "Do Peru à Bahia, ferrovia Transoceânica poderá fortalecer exportações",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/do-peru-bahia-ferrovia-transoceanica-podera-fortalecer-exportacoes",
-      "publishedAt": "2026-12-05T12:32:00+00:00",
+      "id": "98f77a645af45ecc",
+      "title": "Com foco na economia, Lula diz que fará deste o “melhor mandato”",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/com-foco-na-economia-lula-diz-que-fara-deste-o-melhor-mandato",
+      "publishedAt": "2026-12-06T17:27:00+00:00",
       "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
+      "feed": "Agência Brasil — Política",
       "category": "Brasil"
     },
     {
-      "id": "4e2a4f20c602cb96",
-      "title": "Dólar fecha acima de R$ 5,70 e sobe 3,5% na semana",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-fecha-acima-de-r-570-e-sobe-35-na-semana",
-      "publishedAt": "2026-12-04T22:43:00+00:00",
+      "id": "39c30b8a6a5e98ee",
+      "title": "Sete municípios têm eleições suplementares neste domingo",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/sete-municipios-tem-eleicoes-suplementares-neste-domingo",
+      "publishedAt": "2026-12-06T15:11:00+00:00",
       "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
+      "feed": "Agência Brasil — Política",
       "category": "Brasil"
     },
     {
-      "id": "e3bcfcb8c06384e7",
-      "title": "Lula e presidente do Paraguai dão prioridade a acordo de Itaipu",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-e-presidente-do-paraguai-dao-prioridade-acordo-de-itaipu",
-      "publishedAt": "2026-12-04T18:16:00+00:00",
+      "id": "9252ad481dcfea78",
+      "title": "EUA: Exército fuzila Nidal Hasan, autor de tiroteio em base militar",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-exercito-fuzila-nidal-hasan-autor-de-tiroteio-em-base-militar",
+      "publishedAt": "2026-12-06T19:39:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
@@ -52,7 +43,7 @@
     {
       "category": "Brasil",
       "target": 3,
-      "count": 3
+      "count": 2
     },
     {
       "category": "São Paulo",
