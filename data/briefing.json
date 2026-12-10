@@ -1,19 +1,28 @@
 {
-  "editionDate": "2026-12-08",
+  "editionDate": "2026-12-09",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-08T21:55:23.896024+00:00",
+  "generatedAt": "2026-12-10T00:51:40.751953+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "8a73fb0a1fded709",
-      "title": "Sebrae-SP e Codivar entregam Selo de Qualidade para o Turismo a 96 empreendedores do Vale do Ribeira",
-      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/sebrae-sp-e-codivar-entregam-selo-de-qualidade-para-o-turismo-a-96-empreendedores-do-vale-do-ribeira/",
-      "publishedAt": "2026-12-07T17:55:52+00:00",
-      "source": "Sebrae-SP",
-      "feed": "Sebrae-SP — Notícias",
-      "category": "Interesses"
+      "id": "bf1f6bde6a97e398",
+      "title": "IBGE abre consulta pública para discutir conteúdo dos questionários do 14o Censo Demográfico Domiciliar",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48996-ibge-abre-consulta-publica-para-discutir-conteudo-dos-questionarios-do-14-censo-demografico-domiciliar.html",
+      "publishedAt": "2026-12-09T08:21:33+00:00",
+      "source": "IBGE",
+      "feed": "IBGE — Agência de Notícias",
+      "category": "Brasil"
+    },
+    {
+      "id": "d2f28a93cb45ad68",
+      "title": "Governo conclui Portal Único para simplificar comércio exterior",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
+      "publishedAt": "2026-12-08T23:56:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
     },
     {
       "id": "7117f4f399c0f965",
@@ -23,33 +32,6 @@
       "source": "IBGE",
       "feed": "IBGE — Agência de Notícias",
       "category": "Brasil"
-    },
-    {
-      "id": "89a340bbf8c06451",
-      "title": "Com Centro de Convenções lotado, IBGE inicia Confest/Confege 2026 em Natal, no Rio Grande do Norte",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48956-ibge-inicia-confest-confege-2026-em-natal-no-rio-grande-do-norte.html",
-      "publishedAt": "2026-12-08T04:32:10+00:00",
-      "source": "IBGE",
-      "feed": "IBGE — Agência de Notícias",
-      "category": "Brasil"
-    },
-    {
-      "id": "92316757aa2dc8b3",
-      "title": "Dólar tem leve queda e cai 0,24% com reação a pacote fiscal",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-apenas-024-com-reacao-pacote-fiscal",
-      "publishedAt": "2026-12-07T22:34:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
-    },
-    {
-      "id": "c05e6671d9d277dc",
-      "title": "Sebrae-SP entrega diagnóstico de turismo em Cardoso",
-      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/sebrae-sp-entrega-diagnostico-de-turismo-em-cardoso/",
-      "publishedAt": "2026-12-07T13:33:09+00:00",
-      "source": "Sebrae-SP",
-      "feed": "Sebrae-SP — Notícias",
-      "category": "Interesses"
     }
   ],
   "coverage": [
@@ -76,7 +58,7 @@
     {
       "category": "Interesses",
       "target": 2,
-      "count": 2
+      "count": 0
     }
   ],
   "warnings": [],
