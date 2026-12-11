@@ -1,37 +1,109 @@
 {
-  "editionDate": "2026-12-09",
+  "editionDate": "2026-12-11",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-10T00:51:40.751953+00:00",
+  "generatedAt": "2026-12-11T03:21:21.926883+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "bf1f6bde6a97e398",
-      "title": "IBGE abre consulta pública para discutir conteúdo dos questionários do 14o Censo Demográfico Domiciliar",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48996-ibge-abre-consulta-publica-para-discutir-conteudo-dos-questionarios-do-14-censo-demografico-domiciliar.html",
-      "publishedAt": "2026-12-09T08:21:33+00:00",
-      "source": "IBGE",
-      "feed": "IBGE — Agência de Notícias",
+      "id": "30324b0eaa56622f",
+      "title": "Deputados analisam PEC do ajuste fiscal vinda do Senado; acompanhe",
+      "url": "https://www.camara.leg.br/noticias/1328416-deputados-analisam-pec-do-ajuste-fiscal-vinda-do-senado-acompanhe",
+      "publishedAt": "2026-12-10T23:54:00+00:00",
+      "source": "Agência Câmara",
+      "feed": "Agência Câmara — Geral",
       "category": "Brasil"
     },
     {
-      "id": "d2f28a93cb45ad68",
-      "title": "Governo conclui Portal Único para simplificar comércio exterior",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-conclui-portal-unico-para-simplificar-comercio-exterior",
-      "publishedAt": "2026-12-08T23:56:00+00:00",
+      "id": "e16a947c27b13287",
+      "title": "Governo de SP duplica maior ponte do estado com investimento estimado em R$ 390 milhões",
+      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/governo-de-sp-duplica-maior-ponte-do-estado-com-investimento-estimado-em-r-390-milhoes/",
+      "publishedAt": "2026-12-10T22:42:02+00:00",
+      "source": "Agência SP",
+      "feed": "Agência SP — Notícias",
+      "category": "Brasil"
+    },
+    {
+      "id": "53baec665e1cf1ba",
+      "title": "Sebrae-SP impulsiona negócios sustentáveis e turismo gastronômico no 2o Encontro Vegano de Olímpia",
+      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/sebrae-sp-impulsiona-negocios-sustentaveis-e-turismo-gastronomico-no-2o-encontro-vegano-de-olimpia/",
+      "publishedAt": "2026-12-10T19:35:17+00:00",
+      "source": "Sebrae-SP",
+      "feed": "Sebrae-SP — Notícias",
+      "category": "Interesses"
+    },
+    {
+      "id": "f6fd597e9df0edc8",
+      "title": "Senado aprova PEC do ajuste fiscal; texto segue para Câmara",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-pec-do-ajuste-fiscal-texto-segue-para-camara",
+      "publishedAt": "2026-12-10T18:07:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Política",
+      "category": "Brasil"
+    },
+    {
+      "id": "f51ce8bf012b1edf",
+      "title": "Pesquisa Mensal do Mercado Imobiliário – Outubro 2026",
+      "url": "https://secovi.com.br/pesquisa-mensal-do-mercado-imobiliario-outubro-2026/",
+      "publishedAt": "2026-12-10T17:44:40+00:00",
+      "source": "Secovi-SP",
+      "feed": "Secovi-SP — Notícias",
+      "category": "Mercado imobiliário"
+    },
+    {
+      "id": "12dd35a051ff0952",
+      "title": "PS do Hospital do Servidor de São Paulo conta com mais leitos e ala reformada",
+      "url": "https://www.agenciasp.sp.gov.br/saude/ps-do-hospital-do-servidor-de-sao-paulo-conta-com-mais-leitos-e-ala-reformada/",
+      "publishedAt": "2026-12-10T19:01:40+00:00",
+      "source": "Agência SP",
+      "feed": "Agência SP — Notícias",
+      "category": "São Paulo"
+    },
+    {
+      "id": "54de3de2b1f63990",
+      "title": "Locação não residencial cresce 25,7% na Lello em 2026, e site próprio, dados e parcerias guiam imobiliárias em 2027",
+      "url": "https://secovi.com.br/locacao-nao-residencial-cresce-257-na-lello-em-2026-e-site-proprio-dados-e-parcerias-guiam-imobiliarias-em-2027/",
+      "publishedAt": "2026-12-10T21:30:03+00:00",
+      "source": "Secovi-SP",
+      "feed": "Secovi-SP — Notícias",
+      "category": "Mercado imobiliário"
+    },
+    {
+      "id": "356f627ec2a5747e",
+      "title": "Produto imobiliário deve partir da vida do cliente e do poder de compra no território, defendem Gabriel Gollnick e Rodger Campos",
+      "url": "https://secovi.com.br/produto-imobiliario-deve-partir-da-vida-do-cliente-e-do-poder-de-compra-no-territorio-defendem-gabriel-gollnick-e-rodger-campos/",
+      "publishedAt": "2026-12-10T21:09:28+00:00",
+      "source": "Secovi-SP",
+      "feed": "Secovi-SP — Notícias",
+      "category": "Mercado imobiliário"
+    },
+    {
+      "id": "fe2401d4764fe472",
+      "title": "Negócio imobiliário à prova de futuro depende de cinco frentes e de plano de longo prazo, afirma Bruno Loreto",
+      "url": "https://secovi.com.br/negocio-imobiliario-a-prova-de-futuro-depende-de-cinco-frentes-e-de-plano-de-longo-prazo-afirma-bruno-loreto/",
+      "publishedAt": "2026-12-10T21:02:06+00:00",
+      "source": "Secovi-SP",
+      "feed": "Secovi-SP — Notícias",
+      "category": "Mercado imobiliário"
+    },
+    {
+      "id": "7cfb096d9e9073b2",
+      "title": "Metrô terá mudanças na operação das linhas 15-Prata e 17-Ouro neste fim de semana; operação 24 horas será mantida nas demais linhas",
+      "url": "https://www.agenciasp.sp.gov.br/transporte-e-transito/metro-tera-mudancas-na-operacao-das-linhas-15-prata-e-17-ouro-neste-fim-de-semana-operacao-24h-sera-mantida-nas-demais-linhas/",
+      "publishedAt": "2026-12-10T19:05:10+00:00",
+      "source": "Agência SP",
+      "feed": "Agência SP — Notícias",
+      "category": "São Paulo"
+    },
+    {
+      "id": "07dfb7bb149fff57",
+      "title": "Brasileiros viajaram mais em 2025; gasto com turismo bateu recorde",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasileiros-viajaram-mais-em-2025-e-gasto-com-turismo-bateu-recorde",
+      "publishedAt": "2026-12-10T13:01:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
-    },
-    {
-      "id": "7117f4f399c0f965",
-      "title": "IBGE lança nova edição do Atlas Nacional Milton Santos na Confest/Confege 2026",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/48951-ibge-lanca-nova-edicao-do-atlas-nacional-milton-santos-e-amplia-acesso-ao-conhecimento-sobre-o-territorio-brasileiro.html",
-      "publishedAt": "2026-12-08T05:00:00+00:00",
-      "source": "IBGE",
-      "feed": "IBGE — Agência de Notícias",
-      "category": "Brasil"
+      "category": "Interesses"
     }
   ],
   "coverage": [
@@ -48,17 +120,17 @@
     {
       "category": "São Paulo",
       "target": 2,
-      "count": 0
+      "count": 2
     },
     {
       "category": "Mercado imobiliário",
       "target": 4,
-      "count": 0
+      "count": 4
     },
     {
       "category": "Interesses",
       "target": 2,
-      "count": 0
+      "count": 2
     }
   ],
   "warnings": [],
