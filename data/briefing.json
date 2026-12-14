@@ -1,9 +1,9 @@
 {
-  "editionDate": "2026-12-12",
+  "editionDate": "2026-12-13",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-13T01:58:23.038439+00:00",
+  "generatedAt": "2026-12-14T01:50:52.185712+00:00",
   "status": "ready",
-  "sourceFeedsOk": 11,
+  "sourceFeedsOk": 9,
   "sourceFeedsTotal": 11,
   "items": [
     {
@@ -16,22 +16,31 @@
       "category": "Brasil"
     },
     {
-      "id": "6dae46591736d187",
-      "title": "Secovi-SP divulga dados de outubro do mercado imobiliário",
-      "url": "https://secovi.com.br/secovi-sp-divulga-dados-de-outubro-do-mercado-imobiliario/",
-      "publishedAt": "2026-12-10T19:27:53+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
+      "id": "7d302214264fc773",
+      "title": "Trump sanciona projeto que evita paralisação do governo dos EUA",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-sanciona-projeto-que-evita-paralisacao-do-governo-dos-eua",
+      "publishedAt": "2026-12-12T19:47:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Internacional",
+      "category": "Mundo"
     },
     {
-      "id": "f51ce8bf012b1edf",
-      "title": "Pesquisa Mensal do Mercado Imobiliário – Outubro 2026",
-      "url": "https://secovi.com.br/pesquisa-mensal-do-mercado-imobiliario-outubro-2026/",
-      "publishedAt": "2026-12-10T17:44:40+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
+      "id": "4cd654f618c2e9c5",
+      "title": "Governo de São Paulo envia quase 17 mil itens de ajuda humanitária a 16 municípios atingidos pelas chuvas",
+      "url": "https://www.agenciasp.sp.gov.br/defesa-civil/governo-de-sao-paulo-envia-quase-17-mil-itens-de-ajuda-humanitaria-a-16-municipios-atingidos-pelas-chuvas/",
+      "publishedAt": "2026-12-12T22:33:13+00:00",
+      "source": "Agência SP",
+      "feed": "Agência SP — Notícias",
+      "category": "São Paulo"
+    },
+    {
+      "id": "f8141e67787e4a7b",
+      "title": "Entenda o que muda com o pacote de ajuste fiscal",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/entenda-o-que-muda-com-o-pacote-de-ajuste-fiscal",
+      "publishedAt": "2026-12-12T13:00:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
     },
     {
       "id": "29fac3f36da24505",
@@ -43,28 +52,10 @@
       "category": "Brasil"
     },
     {
-      "id": "2cb5186f67aeed38",
-      "title": "CMN amplia limite de crédito a estados e municípios em R$ 1 bilhão",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-amplia-limite-de-credito-estados-e-municipios-em-r-1-bilhao",
-      "publishedAt": "2026-12-11T21:32:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
-    },
-    {
-      "id": "02f223aa6077cb54",
-      "title": "Sebrae-SP e Cotimarg promovem palestra ‘Loja do Futuro: IA para o Turismo’ em Votuporanga",
-      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/sebrae-sp-e-cotimarg-promovem-palestra-loja-do-futuro-ia-para-o-turismo-em-votuporanga/",
-      "publishedAt": "2026-12-11T19:48:19+00:00",
-      "source": "Sebrae-SP",
-      "feed": "Sebrae-SP — Notícias",
-      "category": "Interesses"
-    },
-    {
-      "id": "68d145d934ba03e6",
-      "title": "Irã proíbe navegação em Ormuz de navios com escala em Israel",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/ira-proibe-navegacao-em-ormuz-de-navios-com-escala-em-israel",
-      "publishedAt": "2026-12-11T11:53:00+00:00",
+      "id": "df32d906a53fda6f",
+      "title": "EUA abrem caminho para excluir migrantes ilegais do censo",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/eua-abrem-caminho-para-excluir-migrantes-ilegais-do-censo",
+      "publishedAt": "2026-12-12T18:58:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
@@ -74,7 +65,7 @@
     {
       "category": "Mundo",
       "target": 3,
-      "count": 1
+      "count": 2
     },
     {
       "category": "Brasil",
@@ -84,19 +75,22 @@
     {
       "category": "São Paulo",
       "target": 2,
-      "count": 0
+      "count": 1
     },
     {
       "category": "Mercado imobiliário",
       "target": 4,
-      "count": 2
+      "count": 0
     },
     {
       "category": "Interesses",
       "target": 2,
-      "count": 1
+      "count": 0
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Agência Câmara — Geral: URLError (<urlopen error timed out>)",
+    "IBGE — Agência de Notícias: HTTPError (HTTP Error 403: Forbidden)"
+  ],
   "editorialNote": "Piloto experimental: manchetes, URLs e datas de RSS e API pública, com filtro de relevância por regras. Sem resumos IA ou checagem editorial humana. Acesso público não implica autorização para redistribuição comercial; licenças precisam ser validadas."
 }
