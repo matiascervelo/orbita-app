@@ -1,20 +1,11 @@
 {
   "editionDate": "2026-12-16",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-16T04:43:43.992865+00:00",
+  "generatedAt": "2026-12-16T19:54:29.493186+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
-    {
-      "id": "56eae9eff6d90bab",
-      "title": "Comissão debate a regulamentação da reforma tributária",
-      "url": "https://www.camara.leg.br/noticias/1329039-comissao-debate-a-regulamentacao-da-reforma-tributaria",
-      "publishedAt": "2026-12-15T22:10:00+00:00",
-      "source": "Agência Câmara",
-      "feed": "Agência Câmara — Geral",
-      "category": "Brasil"
-    },
     {
       "id": "ee6d66db4901df91",
       "title": "Reforma tributária: o direito a uma transição",
@@ -32,6 +23,15 @@
       "source": "Secovi-SP",
       "feed": "Secovi-SP — Notícias",
       "category": "Mercado imobiliário"
+    },
+    {
+      "id": "67d85b3eb04c0b7b",
+      "title": "Portal do IBGE e do MPO reúne dados de 2,6 mil municípios das Rotas de Integração Sul-Americana",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49092-portal-do-ibge-e-do-mpo-reune-dados-de-2-6-mil-municipios-das-rotas-de-integracao-sul-americana.html",
+      "publishedAt": "2026-12-16T06:00:00+00:00",
+      "source": "IBGE",
+      "feed": "IBGE — Agência de Notícias",
+      "category": "Brasil"
     },
     {
       "id": "7411bfa913e676d0",
