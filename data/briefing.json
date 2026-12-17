@@ -1,11 +1,29 @@
 {
-  "editionDate": "2026-12-16",
+  "editionDate": "2026-12-17",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-16T19:54:29.493186+00:00",
+  "generatedAt": "2026-12-17T16:29:37.577633+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
+    {
+      "id": "7ba0ebe792fecef9",
+      "title": "Setor de loteamentos chega a 2027 com reforma tributária sem sistemas prontos e licenciamento em modernização",
+      "url": "https://secovi.com.br/setor-de-loteamentos-chega-a-2027-com-reforma-tributaria-sem-sistemas-prontos-e-licenciamento-em-modernizaca/",
+      "publishedAt": "2026-12-16T22:30:56+00:00",
+      "source": "Secovi-SP",
+      "feed": "Secovi-SP — Notícias",
+      "category": "Brasil"
+    },
+    {
+      "id": "4924d231fb988512",
+      "title": "Senado aprova política nacional de economia circular",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular",
+      "publishedAt": "2026-12-16T21:33:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Política",
+      "category": "Brasil"
+    },
     {
       "id": "ee6d66db4901df91",
       "title": "Reforma tributária: o direito a uma transição",
@@ -25,22 +43,13 @@
       "category": "Mercado imobiliário"
     },
     {
-      "id": "67d85b3eb04c0b7b",
-      "title": "Portal do IBGE e do MPO reúne dados de 2,6 mil municípios das Rotas de Integração Sul-Americana",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49092-portal-do-ibge-e-do-mpo-reune-dados-de-2-6-mil-municipios-das-rotas-de-integracao-sul-americana.html",
-      "publishedAt": "2026-12-16T06:00:00+00:00",
-      "source": "IBGE",
-      "feed": "IBGE — Agência de Notícias",
-      "category": "Brasil"
-    },
-    {
-      "id": "7411bfa913e676d0",
-      "title": "Bolsa volta a cair e fecha no menor nível desde janeiro",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/bolsa-volta-cair-e-fecha-no-menor-nivel-desde-janeiro",
-      "publishedAt": "2026-12-15T22:28:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
+      "id": "32f776f17e00dc89",
+      "title": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
+      "url": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis",
+      "publishedAt": "2026-12-17T05:33:00+00:00",
+      "source": "Agência Câmara",
+      "feed": "Agência Câmara — Geral",
+      "category": "Mercado imobiliário"
     },
     {
       "id": "f0597df2d4e4f1b2",
@@ -50,49 +59,13 @@
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Geral",
       "category": "São Paulo"
-    },
-    {
-      "id": "85e1c4656b9b38c3",
-      "title": "Como evitar a violência patrimonial? Conhecer o regime de bens e o valor real do imóvel, diz cofundadora da Brasil M2",
-      "url": "https://secovi.com.br/como-evitar-a-violencia-patrimonial-conhecer-o-regime-de-bens-e-o-valor-real-do-imovel-diz-cofundadora-da-brasil-m%c2%b2/",
-      "publishedAt": "2026-12-15T22:00:46+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
-    },
-    {
-      "id": "e754bb3bb6772be6",
-      "title": "Livro com cerca de 160 autoras trata o negócio imobiliário do estudo de viabilidade ao pós-venda",
-      "url": "https://secovi.com.br/livro-com-cerca-de-160-autoras-trata-o-negocio-imobiliario-do-estudo-de-viabilidade-ao-pos-venda/",
-      "publishedAt": "2026-12-15T21:58:30+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
-    },
-    {
-      "id": "b7da3cfec246b55b",
-      "title": "Após G20, Lula diz que nenhum país deve buscar supremacia sobre outros",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-g20-lula-diz-que-nenhum-pais-deve-buscar-supremacia-sobre-outros",
-      "publishedAt": "2026-12-16T01:08:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Internacional",
-      "category": "Mundo"
-    },
-    {
-      "id": "ca56fc30bd526d5e",
-      "title": "Brasil não assina documento final do G20 divulgado pela Casa Branca",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-nao-assina-documento-final-do-g20-divulgado-pela-casa-branca",
-      "publishedAt": "2026-12-15T23:02:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Internacional",
-      "category": "Mundo"
     }
   ],
   "coverage": [
     {
       "category": "Mundo",
       "target": 3,
-      "count": 2
+      "count": 0
     },
     {
       "category": "Brasil",
@@ -107,7 +80,7 @@
     {
       "category": "Mercado imobiliário",
       "target": 4,
-      "count": 3
+      "count": 2
     },
     {
       "category": "Interesses",
