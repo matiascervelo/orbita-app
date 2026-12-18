@@ -1,11 +1,20 @@
 {
-  "editionDate": "2026-12-17",
+  "editionDate": "2026-12-18",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-17T16:29:37.577633+00:00",
+  "generatedAt": "2026-12-18T16:12:30.532179+00:00",
   "status": "ready",
   "sourceFeedsOk": 11,
   "sourceFeedsTotal": 11,
   "items": [
+    {
+      "id": "354d50257e2e3ccb",
+      "title": "Emenda Constitucional 141/2026 – Redução da jornada – Orientações às empresas de São José dos Campos, São José do Rio Preto e Presidente Prudente",
+      "url": "https://secovi.com.br/emenda-constitucional-141-2026-reducao-da-jornada-orientacoes-as-empresas-de-sao-jose-dos-campos-sao-jose-do-rio-preto-e-presidente-prudente/",
+      "publishedAt": "2026-12-17T14:37:50+00:00",
+      "source": "Secovi-SP",
+      "feed": "Secovi-SP — Notícias",
+      "category": "Brasil"
+    },
     {
       "id": "7ba0ebe792fecef9",
       "title": "Setor de loteamentos chega a 2027 com reforma tributária sem sistemas prontos e licenciamento em modernização",
@@ -16,49 +25,13 @@
       "category": "Brasil"
     },
     {
-      "id": "4924d231fb988512",
-      "title": "Senado aprova política nacional de economia circular",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/senado-aprova-politica-nacional-de-economia-circular",
-      "publishedAt": "2026-12-16T21:33:00+00:00",
+      "id": "3ed99a1765a4294c",
+      "title": "Empresas têm até esta sexta para pagar segunda parcela do 13o",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
+      "publishedAt": "2026-12-18T10:02:00+00:00",
       "source": "Agência Brasil",
-      "feed": "Agência Brasil — Política",
+      "feed": "Agência Brasil — Economia",
       "category": "Brasil"
-    },
-    {
-      "id": "ee6d66db4901df91",
-      "title": "Reforma tributária: o direito a uma transição",
-      "url": "https://secovi.com.br/reforma-tributaria-o-direito-a-uma-transicao/",
-      "publishedAt": "2026-12-15T20:00:00+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Brasil"
-    },
-    {
-      "id": "aa5fa7eb824b2967",
-      "title": "Hubs de mulheres do setor imobiliário apresentam ações para 2027, de guia para canteiros de obras a evento jurídico",
-      "url": "https://secovi.com.br/hubs-de-mulheres-do-setor-imobiliario-apresentam-acoes-para-2027-de-guia-para-canteiros-de-obras-a-evento-juridico/",
-      "publishedAt": "2026-12-15T21:56:54+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
-      "category": "Mercado imobiliário"
-    },
-    {
-      "id": "32f776f17e00dc89",
-      "title": "Deputados aprovam texto-base de projeto que regulamenta registro digital de direitos sobre imóveis",
-      "url": "https://www.camara.leg.br/noticias/1330871-deputados-aprovam-texto-base-de-projeto-que-regulamenta-registro-digital-de-direitos-sobre-imoveis",
-      "publishedAt": "2026-12-17T05:33:00+00:00",
-      "source": "Agência Câmara",
-      "feed": "Agência Câmara — Geral",
-      "category": "Mercado imobiliário"
-    },
-    {
-      "id": "f0597df2d4e4f1b2",
-      "title": "São Paulo fará intervenção em duas linhas de trem da Via Mobilidade",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/sao-paulo-fara-intervencao-em-duas-linhas-de-trem-da-mobilidade",
-      "publishedAt": "2026-12-15T16:48:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Geral",
-      "category": "São Paulo"
     }
   ],
   "coverage": [
@@ -75,12 +48,12 @@
     {
       "category": "São Paulo",
       "target": 2,
-      "count": 1
+      "count": 0
     },
     {
       "category": "Mercado imobiliário",
       "target": 4,
-      "count": 2
+      "count": 0
     },
     {
       "category": "Interesses",
