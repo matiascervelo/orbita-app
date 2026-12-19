@@ -1,9 +1,9 @@
 {
-  "editionDate": "2026-12-18",
+  "editionDate": "2026-12-19",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-18T16:12:30.532179+00:00",
+  "generatedAt": "2026-12-19T15:27:15.526994+00:00",
   "status": "ready",
-  "sourceFeedsOk": 11,
+  "sourceFeedsOk": 9,
   "sourceFeedsTotal": 11,
   "items": [
     {
@@ -16,19 +16,28 @@
       "category": "Brasil"
     },
     {
-      "id": "7ba0ebe792fecef9",
-      "title": "Setor de loteamentos chega a 2027 com reforma tributária sem sistemas prontos e licenciamento em modernização",
-      "url": "https://secovi.com.br/setor-de-loteamentos-chega-a-2027-com-reforma-tributaria-sem-sistemas-prontos-e-licenciamento-em-modernizaca/",
-      "publishedAt": "2026-12-16T22:30:56+00:00",
-      "source": "Secovi-SP",
-      "feed": "Secovi-SP — Notícias",
+      "id": "1e8dbac09ff0c21a",
+      "title": "Dólar cai 0,31% e fecha a semana cotado a R$ 5,65",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-031-e-fecha-semana-cotado-r-565",
+      "publishedAt": "2026-12-18T22:20:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
-      "id": "3ed99a1765a4294c",
-      "title": "Empresas têm até esta sexta para pagar segunda parcela do 13o",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/empresas-tem-ate-esta-sexta-para-pagar-segunda-parcela-do-13o",
-      "publishedAt": "2026-12-18T10:02:00+00:00",
+      "id": "2f689ec607684643",
+      "title": "Ex-presidente José Sarney é transferido para hospital em São Paulo",
+      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo",
+      "publishedAt": "2026-12-18T17:24:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Política",
+      "category": "São Paulo"
+    },
+    {
+      "id": "99e15ff2ead12c10",
+      "title": "Governo lança projeto para ampliar cidadania digital em favelas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-lanca-projeto-para-ampliar-cidadania-digital-em-favelas",
+      "publishedAt": "2026-12-18T23:23:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
@@ -48,7 +57,7 @@
     {
       "category": "São Paulo",
       "target": 2,
-      "count": 0
+      "count": 1
     },
     {
       "category": "Mercado imobiliário",
@@ -61,6 +70,9 @@
       "count": 0
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "Agência Câmara — Geral: URLError (<urlopen error timed out>)",
+    "IBGE — Agência de Notícias: HTTPError (HTTP Error 403: Forbidden)"
+  ],
   "editorialNote": "Piloto experimental: manchetes, URLs e datas de RSS e API pública, com filtro de relevância por regras. Sem resumos IA ou checagem editorial humana. Acesso público não implica autorização para redistribuição comercial; licenças precisam ser validadas."
 }
