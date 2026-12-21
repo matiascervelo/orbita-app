@@ -1,9 +1,9 @@
 {
-  "editionDate": "2026-12-20",
+  "editionDate": "2026-12-21",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-20T15:40:12.523945+00:00",
+  "generatedAt": "2026-12-21T19:47:06.573108+00:00",
   "status": "ready",
-  "sourceFeedsOk": 8,
+  "sourceFeedsOk": 10,
   "sourceFeedsTotal": 11,
   "items": [
     {
@@ -25,22 +25,13 @@
       "category": "Brasil"
     },
     {
-      "id": "d4dfa4cae945b1d2",
-      "title": "Tesouro lança portal com dados de diversidade em empresas estaduais",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/tesouro-lanca-portal-com-dados-de-diversidade-em-empresas-estaduais",
-      "publishedAt": "2026-12-19T11:09:00+00:00",
+      "id": "cd6dc0f6357ac73e",
+      "title": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
+      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
+      "publishedAt": "2026-12-20T15:10:00+00:00",
       "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
+      "feed": "Agência Brasil — Cultura",
       "category": "Brasil"
-    },
-    {
-      "id": "2f689ec607684643",
-      "title": "Ex-presidente José Sarney é transferido para hospital em São Paulo",
-      "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/ex-presidente-jose-sarney-e-transferido-para-hospital-em-sao-paulo",
-      "publishedAt": "2026-12-18T17:24:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Política",
-      "category": "São Paulo"
     }
   ],
   "coverage": [
@@ -57,7 +48,7 @@
     {
       "category": "São Paulo",
       "target": 2,
-      "count": 1
+      "count": 0
     },
     {
       "category": "Mercado imobiliário",
@@ -71,9 +62,7 @@
     }
   ],
   "warnings": [
-    "Agência Câmara — Geral: URLError (<urlopen error timed out>)",
-    "Secovi-SP — Notícias: URLError (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: certificate has expired (_ssl.c:101)",
-    "IBGE — Agência de Notícias: HTTPError (HTTP Error 403: Forbidden)"
+    "Secovi-SP — Notícias: URLError (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certific)"
   ],
   "editorialNote": "Piloto experimental: manchetes, URLs e datas de RSS e API pública, com filtro de relevância por regras. Sem resumos IA ou checagem editorial humana. Acesso público não implica autorização para redistribuição comercial; licenças precisam ser validadas."
 }
