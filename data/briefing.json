@@ -1,36 +1,36 @@
 {
-  "editionDate": "2026-12-21",
+  "editionDate": "2026-12-22",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-21T19:47:06.573108+00:00",
+  "generatedAt": "2026-12-22T17:31:10.779818+00:00",
   "status": "ready",
   "sourceFeedsOk": 10,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "455e2bcb60224778",
-      "title": "Setor produtivo elogia adiamento da reforma tributária pelo governo",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/setor-produtivo-elogia-adiamento-da-reforma-tributaria-pelo-governo",
-      "publishedAt": "2026-12-19T21:20:00+00:00",
+      "id": "f78112748946e4ae",
+      "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
+      "publishedAt": "2026-12-21T17:46:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
-      "id": "88bc0bcc8a96bda7",
-      "title": "Governo aceita aumentar período de testes da reforma tributária",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-aceita-aumentar-periodo-de-testes-da-reforma-tributaria",
-      "publishedAt": "2026-12-19T20:26:00+00:00",
+      "id": "470971a0c4c25dec",
+      "title": "Receita abre consulta a lote da malha fina do Imposto de renda",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
+      "publishedAt": "2026-12-22T09:54:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
-      "id": "cd6dc0f6357ac73e",
-      "title": "TV Brasil transmite tributo a Nara Leão neste domingo, no Recordar TV",
-      "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/tv-brasil-transmite-tributo-nara-leao-neste-domingo-no-recordar-tv",
-      "publishedAt": "2026-12-20T15:10:00+00:00",
+      "id": "4a0a56e10f6fb4f9",
+      "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
+      "publishedAt": "2026-12-21T13:45:00+00:00",
       "source": "Agência Brasil",
-      "feed": "Agência Brasil — Cultura",
+      "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     }
   ],
