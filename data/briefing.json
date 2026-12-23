@@ -1,19 +1,19 @@
 {
-  "editionDate": "2026-12-22",
+  "editionDate": "2026-12-23",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-22T17:31:10.779818+00:00",
+  "generatedAt": "2026-12-23T17:13:10.899813+00:00",
   "status": "ready",
-  "sourceFeedsOk": 10,
+  "sourceFeedsOk": 8,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "f78112748946e4ae",
-      "title": "Toffoli homologa acordo que adia reforma tributária em dois meses",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/toffoli-homologa-acordo-que-adia-reforma-tributaria-em-dois-meses",
-      "publishedAt": "2026-12-21T17:46:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
+      "id": "832ffaa22615b00d",
+      "title": "Governo de São Paulo entrega Espaço Prevenir a Mogi Mirim",
+      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/governo-de-sao-paulo-entrega-espaco-prevenir-a-mogi-mirim/",
+      "publishedAt": "2026-12-22T21:20:57+00:00",
+      "source": "Agência SP",
+      "feed": "Agência SP — Notícias",
+      "category": "São Paulo"
     },
     {
       "id": "470971a0c4c25dec",
@@ -25,20 +25,38 @@
       "category": "Brasil"
     },
     {
-      "id": "4a0a56e10f6fb4f9",
-      "title": "Mercado aumenta expectativa de inflação em 2027 e reduz a de juros",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-aumenta-expectativa-de-inflacao-em-2027-mas-reduz-de-juros",
-      "publishedAt": "2026-12-21T13:45:00+00:00",
+      "id": "c342bd1196a57dac",
+      "title": "Empresas atendidas pelo Sebrae-SP na região de Barretos alcançam crescimento de 34% com ALI Produtividade",
+      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/empresas-atendidas-pelo-sebrae-sp-na-regiao-de-barretos-alcancam-crescimento-de-34-com-ali-produtividade/",
+      "publishedAt": "2026-12-22T16:18:29+00:00",
+      "source": "Sebrae-SP",
+      "feed": "Sebrae-SP — Notícias",
+      "category": "Brasil"
+    },
+    {
+      "id": "c214e9dea76a3a68",
+      "title": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
+      "publishedAt": "2026-12-21T22:34:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
+    },
+    {
+      "id": "c35c35cba28a46b2",
+      "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
+      "publishedAt": "2026-12-23T00:50:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Internacional",
+      "category": "Mundo"
     }
   ],
   "coverage": [
     {
       "category": "Mundo",
       "target": 3,
-      "count": 0
+      "count": 1
     },
     {
       "category": "Brasil",
@@ -48,7 +66,7 @@
     {
       "category": "São Paulo",
       "target": 2,
-      "count": 0
+      "count": 1
     },
     {
       "category": "Mercado imobiliário",
@@ -62,7 +80,9 @@
     }
   ],
   "warnings": [
-    "Secovi-SP — Notícias: URLError (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certific)"
+    "Agência Câmara — Geral: URLError (<urlopen error timed out>)",
+    "Secovi-SP — Notícias: URLError (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certific)",
+    "IBGE — Agência de Notícias: HTTPError (HTTP Error 403: Forbidden)"
   ],
   "editorialNote": "Piloto experimental: manchetes, URLs e datas de RSS e API pública, com filtro de relevância por regras. Sem resumos IA ou checagem editorial humana. Acesso público não implica autorização para redistribuição comercial; licenças precisam ser validadas."
 }
