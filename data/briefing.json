@@ -1,52 +1,52 @@
 {
-  "editionDate": "2026-12-23",
+  "editionDate": "2026-12-24",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-23T17:13:10.899813+00:00",
+  "generatedAt": "2026-12-24T17:13:25.660013+00:00",
   "status": "ready",
-  "sourceFeedsOk": 8,
+  "sourceFeedsOk": 10,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "832ffaa22615b00d",
-      "title": "Governo de São Paulo entrega Espaço Prevenir a Mogi Mirim",
-      "url": "https://www.agenciasp.sp.gov.br/desenvolvimento/governo-de-sao-paulo-entrega-espaco-prevenir-a-mogi-mirim/",
-      "publishedAt": "2026-12-22T21:20:57+00:00",
-      "source": "Agência SP",
-      "feed": "Agência SP — Notícias",
-      "category": "São Paulo"
+      "id": "cc26a79348787d60",
+      "title": "Retrospectiva 2026: Câmara aprova acordo Mercosul-UE, ajuste fiscal, Gás do Povo e Desenrola 3.0",
+      "url": "https://www.camara.leg.br/noticias/1332186-retrospectiva-2026-camara-aprova-acordo-mercosul-ue-ajuste-fiscal-gas-do-povo-e-desenrola-3-0",
+      "publishedAt": "2026-12-23T13:13:00+00:00",
+      "source": "Agência Câmara",
+      "feed": "Agência Câmara — Geral",
+      "category": "Brasil"
     },
     {
-      "id": "470971a0c4c25dec",
-      "title": "Receita abre consulta a lote da malha fina do Imposto de renda",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-abre-consulta-lote-da-malha-fina-do-imposto-de-renda",
-      "publishedAt": "2026-12-22T09:54:00+00:00",
+      "id": "30bdfae1a13446bd",
+      "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
+      "publishedAt": "2026-12-23T23:13:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
-      "id": "c342bd1196a57dac",
-      "title": "Empresas atendidas pelo Sebrae-SP na região de Barretos alcançam crescimento de 34% com ALI Produtividade",
-      "url": "https://sp.agenciasebrae.com.br/cultura-empreendedora/empresas-atendidas-pelo-sebrae-sp-na-regiao-de-barretos-alcancam-crescimento-de-34-com-ali-produtividade/",
-      "publishedAt": "2026-12-22T16:18:29+00:00",
-      "source": "Sebrae-SP",
-      "feed": "Sebrae-SP — Notícias",
-      "category": "Brasil"
-    },
-    {
-      "id": "c214e9dea76a3a68",
-      "title": "Súmula do STF vai barrar pautas-bomba em todas as esferas",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/sumula-do-stf-vai-barrar-pautas-bomba-em-todas-esferas",
-      "publishedAt": "2026-12-21T22:34:00+00:00",
+      "id": "b512b18dee1a18f7",
+      "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
+      "publishedAt": "2026-12-23T13:36:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
-      "id": "c35c35cba28a46b2",
-      "title": "Brasil aceita embaixador dos EUA e países fecham acordo",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/brasil-aceita-embaixador-dos-eua-e-paises-fecham-acordo",
-      "publishedAt": "2026-12-23T00:50:00+00:00",
+      "id": "c26cdafb53736399",
+      "title": "Prefeito do Rio sanciona taxa do turismo na cidade",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
+      "publishedAt": "2026-12-23T14:34:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Interesses"
+    },
+    {
+      "id": "9da26128b9ce416b",
+      "title": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
+      "publishedAt": "2026-12-23T13:00:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
@@ -66,7 +66,7 @@
     {
       "category": "São Paulo",
       "target": 2,
-      "count": 1
+      "count": 0
     },
     {
       "category": "Mercado imobiliário",
@@ -76,13 +76,11 @@
     {
       "category": "Interesses",
       "target": 2,
-      "count": 0
+      "count": 1
     }
   ],
   "warnings": [
-    "Agência Câmara — Geral: URLError (<urlopen error timed out>)",
-    "Secovi-SP — Notícias: URLError (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certific)",
-    "IBGE — Agência de Notícias: HTTPError (HTTP Error 403: Forbidden)"
+    "Secovi-SP — Notícias: URLError (<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certific)"
   ],
   "editorialNote": "Piloto experimental: manchetes, URLs e datas de RSS e API pública, com filtro de relevância por regras. Sem resumos IA ou checagem editorial humana. Acesso público não implica autorização para redistribuição comercial; licenças precisam ser validadas."
 }
