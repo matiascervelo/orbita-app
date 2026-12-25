@@ -1,11 +1,29 @@
 {
-  "editionDate": "2026-12-24",
+  "editionDate": "2026-12-25",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-24T17:13:25.660013+00:00",
+  "generatedAt": "2026-12-25T17:12:38.784492+00:00",
   "status": "ready",
   "sourceFeedsOk": 10,
   "sourceFeedsTotal": 11,
   "items": [
+    {
+      "id": "285a347b67fabfe8",
+      "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
+      "publishedAt": "2026-12-24T20:38:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
+    },
+    {
+      "id": "63022fcdb16a429d",
+      "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
+      "publishedAt": "2026-12-24T15:17:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Internacional",
+      "category": "Mundo"
+    },
     {
       "id": "cc26a79348787d60",
       "title": "Retrospectiva 2026: Câmara aprova acordo Mercosul-UE, ajuste fiscal, Gás do Povo e Desenrola 3.0",
@@ -16,40 +34,13 @@
       "category": "Brasil"
     },
     {
-      "id": "30bdfae1a13446bd",
-      "title": "Dólar cai para R$ 5,64 após confirmação de equipe econômica",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/dolar-cai-para-r-564-apos-confirmacao-de-equipe-economica",
-      "publishedAt": "2026-12-23T23:13:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
+      "id": "b3abed3c9add9389",
+      "title": "\"Segundo o IBGE\" discute desafios da participação e da gestão para pessoas com deficiência",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49182-podcast-segundo-o-ibge-discute-desafios-de-mobilidade-moradia-e-deslocamento-das-pessoas-com-deficiencia-2.html",
+      "publishedAt": "2026-12-24T05:29:46+00:00",
+      "source": "IBGE",
+      "feed": "IBGE — Agência de Notícias",
       "category": "Brasil"
-    },
-    {
-      "id": "b512b18dee1a18f7",
-      "title": "Prévia da inflação acelera em dezembro e faz ano fechar em 5,08%",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/ibge-previa-da-inflacao-sobe-067-em-dezembro",
-      "publishedAt": "2026-12-23T13:36:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
-    },
-    {
-      "id": "c26cdafb53736399",
-      "title": "Prefeito do Rio sanciona taxa do turismo na cidade",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/prefeito-do-rio-sanciona-taxa-do-turismo-na-cidade-0",
-      "publishedAt": "2026-12-23T14:34:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Interesses"
-    },
-    {
-      "id": "9da26128b9ce416b",
-      "title": "Forças Armadas dos EUA afirmam ter atacado embarcação no Caribe",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/forcas-armadas-dos-eua-afirmam-ter-atacado-embarcacao-no-caribe",
-      "publishedAt": "2026-12-23T13:00:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Internacional",
-      "category": "Mundo"
     }
   ],
   "coverage": [
@@ -76,7 +67,7 @@
     {
       "category": "Interesses",
       "target": 2,
-      "count": 1
+      "count": 0
     }
   ],
   "warnings": [
