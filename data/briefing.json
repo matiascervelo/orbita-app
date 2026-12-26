@@ -1,7 +1,7 @@
 {
-  "editionDate": "2026-12-25",
+  "editionDate": "2026-12-26",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-25T17:12:38.784492+00:00",
+  "generatedAt": "2026-12-26T16:17:31.457164+00:00",
   "status": "ready",
   "sourceFeedsOk": 10,
   "sourceFeedsTotal": 11,
@@ -25,22 +25,22 @@
       "category": "Mundo"
     },
     {
-      "id": "cc26a79348787d60",
-      "title": "Retrospectiva 2026: Câmara aprova acordo Mercosul-UE, ajuste fiscal, Gás do Povo e Desenrola 3.0",
-      "url": "https://www.camara.leg.br/noticias/1332186-retrospectiva-2026-camara-aprova-acordo-mercosul-ue-ajuste-fiscal-gas-do-povo-e-desenrola-3-0",
-      "publishedAt": "2026-12-23T13:13:00+00:00",
-      "source": "Agência Câmara",
-      "feed": "Agência Câmara — Geral",
+      "id": "147c3f4530e23787",
+      "title": "Operação Verão Integrada: Governo de SP intensifica vistorias no litoral e vai monitorar praias com satélite e IA",
+      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/operacao-verao-integrada-governo-de-sp-intensifica-vistorias-no-litoral-e-vai-monitorar-praias-com-satelite-e-ia/",
+      "publishedAt": "2026-12-25T15:38:00+00:00",
+      "source": "Agência SP",
+      "feed": "Agência SP — Notícias",
       "category": "Brasil"
     },
     {
-      "id": "b3abed3c9add9389",
-      "title": "\"Segundo o IBGE\" discute desafios da participação e da gestão para pessoas com deficiência",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49182-podcast-segundo-o-ibge-discute-desafios-de-mobilidade-moradia-e-deslocamento-das-pessoas-com-deficiencia-2.html",
-      "publishedAt": "2026-12-24T05:29:46+00:00",
-      "source": "IBGE",
-      "feed": "IBGE — Agência de Notícias",
-      "category": "Brasil"
+      "id": "cf107e25fb0c3bfb",
+      "title": "Bom Prato: confira o funcionamento dos restaurantes neste fim de semana",
+      "url": "https://www.agenciasp.sp.gov.br/social/bom-prato-confira-o-funcionamento-dos-restaurantes-neste-fim-de-semana-3/",
+      "publishedAt": "2026-12-25T11:10:00+00:00",
+      "source": "Agência SP",
+      "feed": "Agência SP — Notícias",
+      "category": "Interesses"
     }
   ],
   "coverage": [
@@ -52,7 +52,7 @@
     {
       "category": "Brasil",
       "target": 3,
-      "count": 3
+      "count": 2
     },
     {
       "category": "São Paulo",
@@ -67,7 +67,7 @@
     {
       "category": "Interesses",
       "target": 2,
-      "count": 0
+      "count": 1
     }
   ],
   "warnings": [
