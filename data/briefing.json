@@ -1,43 +1,16 @@
 {
-  "editionDate": "2026-12-26",
+  "editionDate": "2026-12-27",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-26T16:17:31.457164+00:00",
+  "generatedAt": "2026-12-27T16:56:26.801014+00:00",
   "status": "ready",
   "sourceFeedsOk": 10,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "285a347b67fabfe8",
-      "title": "Governo divulga datas de pagamento do Bolsa Família 2027; confira",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-divulga-datas-de-pagamento-do-bolsa-familia-2027-veja-datas",
-      "publishedAt": "2026-12-24T20:38:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
-    },
-    {
-      "id": "63022fcdb16a429d",
-      "title": "Governo brasileiro repudia declarações dos EUA contra Cuba",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/governo-brasileiro-repudia-declaracoes-dos-eua-contra-cuba",
-      "publishedAt": "2026-12-24T15:17:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Internacional",
-      "category": "Mundo"
-    },
-    {
-      "id": "147c3f4530e23787",
-      "title": "Operação Verão Integrada: Governo de SP intensifica vistorias no litoral e vai monitorar praias com satélite e IA",
-      "url": "https://www.agenciasp.sp.gov.br/meio-ambiente/operacao-verao-integrada-governo-de-sp-intensifica-vistorias-no-litoral-e-vai-monitorar-praias-com-satelite-e-ia/",
-      "publishedAt": "2026-12-25T15:38:00+00:00",
-      "source": "Agência SP",
-      "feed": "Agência SP — Notícias",
-      "category": "Brasil"
-    },
-    {
-      "id": "cf107e25fb0c3bfb",
-      "title": "Bom Prato: confira o funcionamento dos restaurantes neste fim de semana",
-      "url": "https://www.agenciasp.sp.gov.br/social/bom-prato-confira-o-funcionamento-dos-restaurantes-neste-fim-de-semana-3/",
-      "publishedAt": "2026-12-25T11:10:00+00:00",
+      "id": "3bd4d4d1f83756d0",
+      "title": "7a Pesquisa de Percepção do Turismo paulista se estende até 24 de janeiro",
+      "url": "https://www.agenciasp.sp.gov.br/turismo/turismo-paulista-24-janeiro/",
+      "publishedAt": "2026-12-26T18:11:00+00:00",
       "source": "Agência SP",
       "feed": "Agência SP — Notícias",
       "category": "Interesses"
@@ -47,12 +20,12 @@
     {
       "category": "Mundo",
       "target": 3,
-      "count": 1
+      "count": 0
     },
     {
       "category": "Brasil",
       "target": 3,
-      "count": 2
+      "count": 0
     },
     {
       "category": "São Paulo",
