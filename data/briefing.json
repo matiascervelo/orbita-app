@@ -1,31 +1,76 @@
 {
-  "editionDate": "2026-12-27",
+  "editionDate": "2026-12-29",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-27T16:56:26.801014+00:00",
+  "generatedAt": "2026-12-29T17:55:50.323608+00:00",
   "status": "ready",
   "sourceFeedsOk": 10,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "3bd4d4d1f83756d0",
-      "title": "7a Pesquisa de Percepção do Turismo paulista se estende até 24 de janeiro",
-      "url": "https://www.agenciasp.sp.gov.br/turismo/turismo-paulista-24-janeiro/",
-      "publishedAt": "2026-12-26T18:11:00+00:00",
-      "source": "Agência SP",
-      "feed": "Agência SP — Notícias",
-      "category": "Interesses"
+      "id": "ea56bafff755ee33",
+      "title": "Governo propõe avaliação de R$ 547 bilhões em benefícios tributários",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/governo-propoe-avaliacao-de-r-547-bilhoes-em-beneficios-tributarios",
+      "publishedAt": "2026-12-28T22:58:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
+    },
+    {
+      "id": "313c4ceacef021cc",
+      "title": "Destaque de CBS aumenta mesmo com adiamento de reforma tributária",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/destaque-de-cbs-aumenta-mesmo-com-adiamento-de-reforma-tributaria",
+      "publishedAt": "2026-12-28T15:27:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
+    },
+    {
+      "id": "6fc7d008de9044e0",
+      "title": "Embaixador apela para países deterem guerra de Trump contra Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/embaixador-apela-para-paises-deterem-guerra-de-trump-contra-cuba",
+      "publishedAt": "2026-12-28T23:15:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Internacional",
+      "category": "Mundo"
+    },
+    {
+      "id": "cdc1d3f7de5b3421",
+      "title": "Oposição quer restringir poder de guerra de Trump após agressão a Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/oposicao-quer-restringir-poder-de-guerra-de-trump-apos-agressao-cuba",
+      "publishedAt": "2026-12-28T20:50:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Internacional",
+      "category": "Mundo"
+    },
+    {
+      "id": "2a4f36f7ce8fd75b",
+      "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
+      "publishedAt": "2026-12-28T21:08:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
+    },
+    {
+      "id": "579456330df87d9c",
+      "title": "Lula pede reunião do Conselho de Segurança da ONU para tratar de Cuba",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-pede-reuniao-do-conselho-de-seguranca-da-onu-para-tratar-de-cuba",
+      "publishedAt": "2026-12-29T00:23:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Internacional",
+      "category": "Mundo"
     }
   ],
   "coverage": [
     {
       "category": "Mundo",
       "target": 3,
-      "count": 0
+      "count": 3
     },
     {
       "category": "Brasil",
       "target": 3,
-      "count": 0
+      "count": 3
     },
     {
       "category": "São Paulo",
@@ -40,7 +85,7 @@
     {
       "category": "Interesses",
       "target": 2,
-      "count": 1
+      "count": 0
     }
   ],
   "warnings": [
