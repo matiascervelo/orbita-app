@@ -1,27 +1,36 @@
 {
-  "editionDate": "2026-12-30",
+  "editionDate": "2026-12-31",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-30T21:04:45.840915+00:00",
+  "generatedAt": "2026-12-31T17:51:16.546779+00:00",
   "status": "ready",
   "sourceFeedsOk": 10,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "6f2a5f313c5ed95f",
-      "title": "Receita paga lote da malha fina do Imposto de Renda nesta quarta",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/receita-paga-lote-da-malha-fina-do-imposto-de-renda-nesta-quarta",
-      "publishedAt": "2026-12-30T10:14:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
+      "id": "dec04f7895366add",
+      "title": "IBGE divulga calendário oficial de divulgações para 2027",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49203-ibge-divulga-calendario-oficial-de-divulgacoes-para-2027.html",
+      "publishedAt": "2026-12-30T08:00:00+00:00",
+      "source": "IBGE",
+      "feed": "IBGE — Agência de Notícias",
       "category": "Brasil"
     },
     {
-      "id": "9b64572a04458bfe",
-      "title": "IBGE disponibiliza Agenda semanal com programações para os dias 28/12 a 3 de janeiro",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49186-ibge-disponibiliza-agenda-semanal-com-programacoes-para-os-dias-28-12-a-3-de-janeiro.html",
-      "publishedAt": "2026-12-28T12:00:25+00:00",
-      "source": "IBGE",
-      "feed": "IBGE — Agência de Notícias",
+      "id": "27b6b179de036b67",
+      "title": "Ajuste fiscal deve dominar o debate econômico em 2027",
+      "url": "https://www.camara.leg.br/noticias/1332328-ajuste-fiscal-deve-dominar-o-debate-economico-em-2027",
+      "publishedAt": "2026-12-30T16:52:00+00:00",
+      "source": "Agência Câmara",
+      "feed": "Agência Câmara — Geral",
+      "category": "Brasil"
+    },
+    {
+      "id": "5d0733192d5cba56",
+      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
+      "publishedAt": "2026-12-31T00:22:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
       "category": "Brasil"
     },
     {
@@ -34,28 +43,19 @@
       "category": "Mundo"
     },
     {
-      "id": "da314ef428e42a55",
-      "title": "Trabalhadores de empresas de ônibus encerram greve no Rio de Janeiro",
-      "url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/trabalhadores-de-empresas-de-onibus-encerram-greve-no-rio-de-janeiro",
-      "publishedAt": "2026-12-29T22:19:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Geral",
-      "category": "Brasil"
-    },
-    {
-      "id": "1fb436aacdef567f",
-      "title": "Justificativa dos EUA para atacar Cuba é ficção, diz Brasil na ONU",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/justificativa-dos-eua-para-atacar-cuba-e-ficcao-diz-brasil-na-onu",
-      "publishedAt": "2026-12-29T21:39:00+00:00",
+      "id": "6e7c3d1130d1760e",
+      "title": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
+      "publishedAt": "2026-12-30T22:17:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
     },
     {
-      "id": "93a64d13e604e2de",
-      "title": "ONU: Cuba defende socialismo e acusa EUA de ameaçarem a América Latina",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/onu-cuba-defende-socialismo-e-acusa-eua-de-ameacarem-america-latina",
-      "publishedAt": "2026-12-29T20:29:00+00:00",
+      "id": "c0a3ac5ba36f43fb",
+      "title": "Mais de 100 especialistas dos EUA chamam ataque a Cuba de ilegal",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
+      "publishedAt": "2026-12-30T21:38:00+00:00",
       "source": "Agência Brasil",
       "feed": "Agência Brasil — Internacional",
       "category": "Mundo"
