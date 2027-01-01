@@ -1,16 +1,34 @@
 {
-  "editionDate": "2026-12-31",
+  "editionDate": "2027-01-01",
   "timezone": "America/Sao_Paulo",
-  "generatedAt": "2026-12-31T17:51:16.546779+00:00",
+  "generatedAt": "2027-01-01T18:08:54.129605+00:00",
   "status": "ready",
   "sourceFeedsOk": 10,
   "sourceFeedsTotal": 11,
   "items": [
     {
-      "id": "dec04f7895366add",
-      "title": "IBGE divulga calendário oficial de divulgações para 2027",
-      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49203-ibge-divulga-calendario-oficial-de-divulgacoes-para-2027.html",
-      "publishedAt": "2026-12-30T08:00:00+00:00",
+      "id": "3d23aae32a5dafd1",
+      "title": "Trump impõe tarifa de 15% sobre importações de cobre refinado",
+      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/trump-impoe-tarifa-de-15-sobre-importacoes-de-cobre-refinado",
+      "publishedAt": "2026-12-31T15:46:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Internacional",
+      "category": "Mundo"
+    },
+    {
+      "id": "9377231591dcfd00",
+      "title": "CMN reduz juros para parte de famílias do Minha Casa, Minha Vida",
+      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/cmn-reduz-juros-para-parte-de-familias-do-minha-casa-minha-vida",
+      "publishedAt": "2026-12-31T14:22:00+00:00",
+      "source": "Agência Brasil",
+      "feed": "Agência Brasil — Economia",
+      "category": "Brasil"
+    },
+    {
+      "id": "3ae6f4f5331fe984",
+      "title": "Podcast \"Segundo o IBGE\" analisa como desigualdades sociais e de gênero afetam afetividade e maternidade",
+      "url": "http://agenciadenoticias.ibge.gov.br/agencia-noticias/2012-agencia-de-noticias/noticias/49201-podcast-segundo-o-ibge-analisa-como-desigualdades-sociais-e-de-genero-afetam-a-vida-afetiva-e-a-experiencia-da-maternidade.html",
+      "publishedAt": "2026-12-31T12:00:00+00:00",
       "source": "IBGE",
       "feed": "IBGE — Agência de Notícias",
       "category": "Brasil"
@@ -23,49 +41,13 @@
       "source": "Agência Câmara",
       "feed": "Agência Câmara — Geral",
       "category": "Brasil"
-    },
-    {
-      "id": "5d0733192d5cba56",
-      "title": "Brasil alerta que tarifa de 10% sobre aeronaves prejudica EUA",
-      "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/brasil-alerta-que-tarifa-de-10-sobre-aeronaves-prejudica-eua",
-      "publishedAt": "2026-12-31T00:22:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Economia",
-      "category": "Brasil"
-    },
-    {
-      "id": "2b87e9411b74a7e1",
-      "title": "Lula telefona para presidente de Cuba e presta solidariedade",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade",
-      "publishedAt": "2026-12-30T00:17:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Internacional",
-      "category": "Mundo"
-    },
-    {
-      "id": "6e7c3d1130d1760e",
-      "title": "Após ataque a Cuba, Trump reúne apoio de aliados latino-americanos",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/apos-ataque-cuba-trump-reune-apoio-de-aliados-latino-americanos",
-      "publishedAt": "2026-12-30T22:17:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Internacional",
-      "category": "Mundo"
-    },
-    {
-      "id": "c0a3ac5ba36f43fb",
-      "title": "Mais de 100 especialistas dos EUA chamam ataque a Cuba de ilegal",
-      "url": "https://agenciabrasil.ebc.com.br/internacional/noticia/2026-12/mais-de-100-especialistas-dos-eua-chamam-ataque-cuba-de-ilegal",
-      "publishedAt": "2026-12-30T21:38:00+00:00",
-      "source": "Agência Brasil",
-      "feed": "Agência Brasil — Internacional",
-      "category": "Mundo"
     }
   ],
   "coverage": [
     {
       "category": "Mundo",
       "target": 3,
-      "count": 3
+      "count": 1
     },
     {
       "category": "Brasil",
